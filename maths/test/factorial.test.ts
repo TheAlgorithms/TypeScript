@@ -19,7 +19,7 @@ describe('factorial', () => {
     expect(factorial(num)).toBe(expected)
   })
 
-  test('of 1 should be 0 by definition', () => {
+  test('of 0 should be 1 by definition', () => {
     expect(factorial(0)).toBe(1)
   })
 })
