@@ -33,6 +33,8 @@ export const coinChange = (money: number, coins: number[]): CoinChange => {
     coins: []
   }
 
+  if (res.minCoins === Infinity) return res
+
   let total: number = money
   while (total > 0) {
     res.coins.push(lastCoin[total])
