@@ -22,6 +22,14 @@ const cases: TestCase[] = [
       minCoins: 2,
       coins: [5, 5]
     }
+  },
+  {
+    money: 3,
+    coins: [2],
+    expected: {
+      minCoins: Infinity,
+      coins: []
+    }
   }
 ]
 
